@@ -53,7 +53,7 @@ vm_id_4_cpu          = 2
 vm_id_4_memory       = 2048
 vm_id_4_floating     = 1024
 vm_id_4_datastore_id = "local-lvm"
-vm_id_4_disksize     = 15
+vm_id_4_disksize     = 25
 vm_id_4_address      = "192.168.10.102/24"
 vm_id_4_gateway      = "192.168.10.1"
 
